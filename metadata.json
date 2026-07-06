@@ -1,0 +1,6 @@
+{
+  "name": "Online Safety Guide",
+  "description": "A simple, highly accessible online safety and privacy guide for seniors and non-tech savvy users, featuring interactive tutorials, search guidance, scam database, and security explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
